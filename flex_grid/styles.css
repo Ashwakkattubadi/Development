@@ -5,7 +5,7 @@ h1{
     display: flex;
     justify-content: center;
     display: grid;
-    grid-template-columns: 30% 30% 30%;
+    grid-template-columns: 20% 20% 20%;
     grid-template-rows: 50% 50%;
     
 }
@@ -13,7 +13,7 @@ h1{
     margin: 5px;
     text-align: center;
     border: solid black 2px;
-    background-color: rgb(153, 216, 101);
+    background-color: rgb(123, 187, 212);
     color: black;
     align-content: center;
     padding: 20px;
@@ -26,7 +26,7 @@ h1{
     display: flex;
     justify-content: center;
     display: grid;
-    grid-template-columns: 20% 40% 40%;
+    grid-template-columns: 10% 20% 20%;
     grid-template-rows: 25% 25% 25% 25%;
 }
 .h{
