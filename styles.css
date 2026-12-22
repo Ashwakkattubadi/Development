@@ -1,0 +1,23 @@
+h1{
+    text-align: center;
+}
+.flexb{
+    display: flex;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-template-rows: 50% 50%;
+    
+}
+.b{
+    margin: 5px;
+    text-align: center;
+    border: solid black 1px;
+    background-color: aqua;
+    color: black;
+
+}
+.b1{
+    grid-column: span 2;
+}
+
