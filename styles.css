@@ -12,12 +12,33 @@ h1{
 .b{
     margin: 5px;
     text-align: center;
-    border: solid black 1px;
-    background-color: aqua;
+    border: solid black 2px;
+    background-color: rgb(153, 216, 101);
     color: black;
+    align-content: center;
+    padding: 20px;
 
 }
 .b1{
     grid-column: span 2;
+}
+.layout{
+    display: flex;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 20% 40% 40%;
+    grid-template-rows: 25% 25% 25% 25%;
+}
+.h{
+    grid-column: span 3;
+}
+.s{
+    grid-row: span 2;
+}
+.c1{
+    grid-column: span 2;
+}
+.f{
+    grid-column: span 3;
 }
 
